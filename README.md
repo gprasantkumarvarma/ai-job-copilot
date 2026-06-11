@@ -4,6 +4,8 @@
 > Local-first · Human-in-the-loop · 16 specialised agents · Telegram integration
 
 ---
+<img width="950" height="431" alt="image" src="https://github.com/user-attachments/assets/d810e163-c9cb-4f59-9e24-e618cd540954" />
+
 
 ## What it does
 
